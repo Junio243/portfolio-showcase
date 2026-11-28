@@ -44,9 +44,6 @@ export const metadata: Metadata = {
     description: '6 projetos em produção com Next.js, Supabase e IA',
     images: ['/og-image.png'],
   },
-  verification: {
-    github: 'Junio243',
-  },
 };
 
 export default function RootLayout({
