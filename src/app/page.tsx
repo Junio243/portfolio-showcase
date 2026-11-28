@@ -16,7 +16,6 @@ import {
   Globe,
   Terminal,
   Sparkles,
-  ChevronRight,
   Moon,
   Sun,
   Loader2,
